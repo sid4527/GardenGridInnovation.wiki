@@ -4,6 +4,7 @@
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
+* [Issues](../wiki/issues)
 ### Architecture
 * [Solution Overview](../wiki/solution-overview)
 * [Technology stack](../wiki/arch-tech-stack)

@@ -1,7 +1,7 @@
 # Tools
  
 ### Code Editor
-Visual Studio Code1
+Visual Studio Code
 
 ### Version Control:
 Git
@@ -13,7 +13,7 @@ AWS
 Google Analytics
 
 ### Languages
-Front-End: HTML/CSS/Javascript, React
+Front-End: HTML/CSS/Javascript, React`br`
 Back-End: Javascript, Node.Js
 Database: SQL
 

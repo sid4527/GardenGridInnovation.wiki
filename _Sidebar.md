@@ -1,4 +1,4 @@
-### Replace this with the project name
+### Garden Grid
 * [Project Overview](../wiki)
 ### Requirements
 * [Major Features](../wiki/features)

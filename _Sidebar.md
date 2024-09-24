@@ -23,11 +23,14 @@
 * [Sprint 2 Objectives](../wiki/start-sprint2-plan)
 * [Mid Sprint 2 status](../wiki/mid-sprint2-status)
 * [End Sprint 2 status](../wiki/end-sprint2-status)
+* [Sprint 2 Milestone](../wiki/sprint-2-milestone)
 #### Sprint 3
 * [Sprint 3 Objectives](../wiki/start-sprint3-plan)
 * [Mid Sprint 3 status](../wiki/mid-sprint3-status)
 * [End Sprint 3 status](../wiki/end-sprint3-status)
+* [Sprint 3 Milestone](../wiki/sprint-3-milestone)
 #### Sprint 4
 * [Sprint 4 Objectives](../wiki/start-sprint4-plan)
 * [Mid Sprint 4 status](../wiki/mid-sprint4-status)
 * [End Sprint 4 status](../wiki/end-sprint4-status)
+* [Sprint 4 Milestone](../wiki/sprint-4-milestone)

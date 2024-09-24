@@ -10,7 +10,7 @@ Within the scope of the project we expect to deliver an app that will include an
 - Project Lead: Siddique Baksh
 - Project Manager: Rajveer Singh
 - Architect / Tech lead: Lijuan Liu
-- Developers: Chakradhar Yarabolu
+- Developers: Siddique Baksh, Lijuan Liu, Chakradhar Yarabolu
 - DevOps / Automation: Siddique Baksh, Chakradhar Yarabolu, Lijuan Liu
 - Test Engineer: Poojan Solanki
 - UX Designer: Siddique Baksh, Chakradhar Yarabolu

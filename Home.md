@@ -14,7 +14,7 @@ Within the scope of the project we expect to deliver an app that will include an
 - DevOps / Automation: Siddique Baksh, Chakradhar Yarabolu, Lijuan Liu
 - Test Engineer: Poojan Solanki
 - UX Designer: Siddique Baksh, Chakradhar Yarabolu
-- Requirements Engineer: Siddique Baksh
+- Requirements Engineer: Siddique Baksh, Poojan Solanki
 ## Project Risks
 Scalability: The system needs to handle large-scale inventories across multiple garden centers or nurseries. A failure to scale the app could result in slow performance or crashes, especially when managing thousands of entries.
 

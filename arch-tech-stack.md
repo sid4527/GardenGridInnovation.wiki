@@ -1,4 +1,4 @@
-[Tools](https://github.com/sid4527/GardenGridInnovation/wiki/Technology-Stack#tools)
+Tools
 [Code Editor](https://github.com/sid4527/GardenGridInnovation/wiki/Technology-Stack#code-editor)
 [Version Control:](https://github.com/sid4527/GardenGridInnovation/wiki/Technology-Stack#version-control)
 [Hosting](https://github.com/sid4527/GardenGridInnovation/wiki/Technology-Stack#hosting)

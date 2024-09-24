@@ -20,10 +20,15 @@ this role >>
 this role >>
 ## Project Risks
 << Scalability: The system needs to handle large-scale inventories across multiple garden centers or nurseries. A failure to scale the app could result in slow performance or crashes, especially when managing thousands of entries.
+
 Data Synchronization: Syncing real-time inventory data across multiple devices and locations can be complex. Inconsistent data could cause discrepancies in inventory tracking.
+
 Weather and Seasonal Variability: The app must account for seasonal and regional differences in plant care (e.g., watering schedules), which could be difficult to standardize across regions. >>
 ## Assumptions
 << Users are tech-savvy to some degree: It can be assumed that users (garden center staff, managers, or nursery workers) will have some basic level of familiarity with smartphones, tablets, or computers. They can navigate through apps, input data, and take photos.
+
 Users need real-time access to data: It is assumed that users require up-to-date information on plant inventory, care schedules, and location data. Hence, the app should update and sync in real-time across devices.
+
 Photo documentation will be important: Users will regularly take photos of plants for growth monitoring, disease tracking, and inventory updates. Thus, the app will need to support photo uploads and image storage.
+
 Notifications and reminders are required: The app assumes that users need timely reminders for plant care tasks and updates, necessitating a notification system. >>

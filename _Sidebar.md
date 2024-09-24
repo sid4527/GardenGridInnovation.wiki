@@ -1,5 +1,6 @@
 ### Garden Grid
 * [Project Overview](../wiki)
+* [Project Board](../wiki/board)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)

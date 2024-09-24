@@ -9,15 +9,12 @@ Within the scope of the project we expect to deliver an app that will include an
 ## Roles
 - Project Lead: Siddique Baksh
 - Project Manager: Rajveer Singh
-- Architect / Tech lead: Lijuan Li
+- Architect / Tech lead: Lijuan Liu
 - Developers: Chakradhar Yarabolu
-- DevOps / Automation: << replace this with first name of person(s) that assume
-this role >>
+- DevOps / Automation: Siddique Baksh, Chakradhar Yarabolu, Lijuan Liu
 - Test Engineer: Poojan Solanki
-- UX Designer: << replace this with first name of person(s) that assume this role
->>
-- Requirements Engineer: << replace this with first name of person(s) that assume
-this role >>
+- UX Designer: Siddique Baksh, Chakradhar Yarabolu
+- Requirements Engineer: Siddique Baksh
 ## Project Risks
 Scalability: The system needs to handle large-scale inventories across multiple garden centers or nurseries. A failure to scale the app could result in slow performance or crashes, especially when managing thousands of entries.
 

@@ -13,9 +13,12 @@ AWS
 Google Analytics
 
 ### Languages
-Front-End: HTML/CSS/Javascript, React`br`
-Back-End: Javascript, Node.Js
-Database: SQL
+### Front-End 
+HTML/CSS/Javascript, React
+### Back-End 
+Javascript, Node.Js
+### Database 
+SQL
 
 ### Frameworks
 React

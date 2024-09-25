@@ -5,7 +5,7 @@ Solution: To address these issues, there is a need for a comprehensive garden in
 ## Project vision
 ### Purpose 
 1. Streamline operations for large garden centers and nurseries
-2. Efficiently manage inventory of plants and trees
+2. Efficiently manage inventory of plants, trees, and other gardening related inventory
 ### Key Features
 ### Inventory Management
 

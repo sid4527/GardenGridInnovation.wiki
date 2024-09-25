@@ -6,30 +6,33 @@ Solution: To address these issues, there is a need for a comprehensive garden in
 ### Overview
 Purpose: Streamline operations for large garden centers and nurseries
 Main Function: Efficient inventory management of plants and trees
-Key Features
-Inventory Management
+### Key Features
+### Inventory Management
 
-Track incoming items
-Track outgoing items
-Unique IDs for each specimen
-Scheduling Features
+1. Track incoming items
+2. Track outgoing items
+3. Unique IDs for each specimen
 
-Watering schedules
-Essential care task reminders
-Reporting Tools
+### Scheduling Features
 
-Plant growth reports
-Inventory reports
-Financial reports (profit vs. loss)
-Plant health reports
-Additional Information for Entries
+1. Watering schedules
+2. Essential care task reminders
 
-Bin identification number
-Photos of each specimen
-Benefits
-Ensures optimal growth for each plant and tree
-Seamless monitoring of growth and inventory management
-The garden inventory app is designed to streamline operations for large garden centers and nurseries, enabling users to manage their inventory of plants and trees efficiently. With this app, users can easily track incoming and outgoing items, complete with unique IDs for each specimen. Additionally, the app offers scheduling features for watering and other essential care tasks, ensuring every plant and tree receives the attention it needs for optimal growth. This web application will also feature reports showing administrators various data such as plant growth, inventory reports, financial reports showing profit vs. loss, and plant health. Each entry will include a bin identification number and photos, allowing for seamless monitoring of growth and inventory management.
+### Reporting Tools
+
+1. Plant growth reports
+2. Inventory reports
+3. Financial reports (profit vs. loss)
+4. Plant health reports
+
+### Additional Information for Entries
+
+1. Bin identification number
+2. Photos of each specimen
+
+### Benefits
+1. Ensures optimal growth for each plant and tree
+2. Seamless monitoring of growth and inventory management
 
 ### Project Scope
 Within the scope of the project we expect to deliver an app that will include an inventory system for the items within a garden center i.e the plants and trees and within that include photos and item numbers allowing us to track inventory efficiently. Additionally, the app will include scheduling features for watering and other essential care tasks, which can give plants and trees optimal growth.

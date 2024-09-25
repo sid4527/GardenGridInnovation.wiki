@@ -1,5 +1,6 @@
 # Project Overview
-Problem Statement: Garden centers and nurseries face significant challenges in managing their inventory of plants and trees. Current manual processes often lead to inefficiencies, such as inaccurate tracking of incoming and outgoing stock, missed care schedules, and difficulties in monitoring plant growth. As a result, these establishments struggle to optimize plant health and maximize productivity. This leads to potential losses and dissatisfied customers.
+### Problem Statement 
+Garden centers and nurseries face significant challenges in managing their inventory of plants and trees. Current manual processes often lead to inefficiencies, such as inaccurate tracking of incoming and outgoing stock, missed care schedules, and difficulties in monitoring plant growth. As a result, these establishments struggle to optimize plant health and maximize productivity. This leads to potential losses and dissatisfied customers.
 
 Solution: To address these issues, there is a need for a comprehensive garden inventory management application that provides a streamlined solution for tracking inventory, scheduling care tasks, and monitoring growth. This app should enhance operational efficiency, improve decision-making, and support the overall health of the plants. This should ultimately benefit both the business and its customers.
 ## Project vision

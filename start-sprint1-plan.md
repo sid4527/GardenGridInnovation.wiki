@@ -1,5 +1,5 @@
 ### Sprint 1 Plan
-1. Cleary define what we will be developing by having finalized user stories, finalized list of functionality, etc... (High)
+1. Cleary define what we will be developing by having finalized user stories and list of functionality (High)
 2. Have a sketch on Figma of the web application (High)
 3. Set up the database/server the developers will be using (High)
 4. Set up Visual Studio Code on each developer's environment (High)

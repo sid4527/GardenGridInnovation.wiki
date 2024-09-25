@@ -6,5 +6,5 @@
 5. Ensure team members are comfortable using git, which is the version control for this project (High)
 6. Create a workable base for the web application with React/Node.js and commit that to the main branch (High)
 7. Developers will clone the main branch to their local system (High)
-7. Ensure all developers branch off of the main branch (trunk) and begin development of the front-end (High)
-8. Have a mock-up ready for the front end of the system (Low)
+8. Developers will begin development of the front-end (High)
+9. End of sprint, developers should have a mock-up ready for the front end of the system merged successfully into the main branch(Low)

@@ -48,11 +48,14 @@ Within the scope of the project we expect to deliver an app that will include an
 - UX Designer: Siddique Baksh, Chakradhar Yarabolu, Poojan Solanki
 - Requirements Engineer: Siddique Baksh, Poojan Solanki
 ## Project Risks
-Scalability: The system needs to handle large-scale inventories across multiple garden centers or nurseries. A failure to scale the app could result in slow performance or crashes, especially when managing thousands of entries.
+### Scalability 
+The system needs to handle large-scale inventories across multiple garden centers or nurseries. A failure to scale the app could result in slow performance or crashes, especially when managing thousands of entries.
 
-Data Synchronization: Syncing real-time inventory data across multiple devices and locations can be complex. Inconsistent data could cause discrepancies in inventory tracking.
+### Data Synchronization 
+Syncing real-time inventory data across multiple devices and locations can be complex. Inconsistent data could cause discrepancies in inventory tracking.
 
-Weather and Seasonal Variability: The app must account for seasonal and regional differences in plant care (e.g., watering schedules), which could be difficult to standardize across regions.
+### Weather and Seasonal Variability 
+The app must account for seasonal and regional differences in plant care (e.g., watering schedules), which could be difficult to standardize across regions.
 ## Assumptions
 Users are tech-savvy to some degree: It can be assumed that users (garden center staff, managers, or nursery workers) will have some basic level of familiarity with smartphones, tablets, or computers. They can navigate through apps, input data, and take photos.
 

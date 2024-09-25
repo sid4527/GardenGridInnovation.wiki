@@ -6,7 +6,7 @@ Solution: To address these issues, there is a need for a comprehensive garden in
 ### Purpose 
 1. Streamline operations for large garden centers and nurseries
 2. Efficiently manage inventory of plants, trees, and other gardening related inventory
-### Key Features
+## Key Features
 ### Inventory Management
 
 1. Track incoming items

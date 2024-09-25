@@ -7,4 +7,4 @@
 6. Create a workable base for the web application with React/Node.js and commit that to the main branch (High)
 7. Developers will clone the main branch to their local system (High)
 8. Developers will begin development of the front-end (High)
-9. End of sprint, developers should have a mock-up ready for the front end of the system merged successfully into the main branch(Low)
+9. At the end of the sprint, developers should have a mock-up ready for the front end of the system merged successfully into the main branch(Low)

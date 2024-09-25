@@ -4,10 +4,10 @@ Garden centers and nurseries face significant challenges in managing their inven
 
 ### Solution 
 To address these issues, there is a need for a comprehensive garden inventory management application that provides a streamlined solution for tracking inventory, scheduling care tasks, and monitoring growth. This app should enhance operational efficiency, improve decision-making, and support the overall health of the plants. This should ultimately benefit both the business and its customers.
-## Project vision
+## Project Vision
 ### Purpose 
 1. Streamline operations for large garden centers and nurseries
-2. Efficiently manage inventory of plants, trees, and other gardening related inventory
+2. Efficiently manage inventory of plants, trees, and other gardening-related inventory
 ## Key Features
 ### Inventory Management
 

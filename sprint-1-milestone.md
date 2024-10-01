@@ -13,7 +13,7 @@
 ### Database Setup
 1. Description: Set up the database/server the developers will be using, configure access and ensure it is connected to the project repository. (High)
 2. Done Criteria: Database is fully operational, server is up and running, and documentation is available for developers to connect to the database.
-3. Assignee: Siddique Baksh,Rajveer Singh
+3. Assignee: Siddique Baksh, Rajveer Singh
 
 ### Visual Studio Code Setup
 1. Description: Set up Visual Studio Code on each developer's environment (High)

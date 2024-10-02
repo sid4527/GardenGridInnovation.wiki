@@ -1,1 +1,6 @@
 ![Login Page](https://github.com/user-attachments/assets/da41b952-8d70-435b-865e-3a971eaef465)
+![home_Page_mockup](https://github.com/user-attachments/assets/05925caf-4240-4bf0-9bde-4cafe4d000e6)
+![entries_Page_mockup](https://github.com/user-attachments/assets/b8a3d3f9-f08b-431f-b19c-75b6a8f53b5c)
+![inventory_Page_mockup](https://github.com/user-attachments/assets/fb175170-0705-404a-a9b1-1508032206ce)
+![reports_Page_mockup](https://github.com/user-attachments/assets/a186d3c6-3ded-456c-a3bd-138d79de414c)
+![resources_Page_mockup](https://github.com/user-attachments/assets/220ed284-a318-4909-b576-37b53e6149d2)

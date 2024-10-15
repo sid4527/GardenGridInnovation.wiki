@@ -1,5 +1,6 @@
 ### Garden Grid
 * [Project Overview](../wiki)
+* [Project Overview](https://github.com/sid4527/GardenGridInnovation/projects?query=is%3Aopen)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)

@@ -17,17 +17,14 @@ End of Sprint 1 Status Update
 | Web-app Hosting | :green_circle: | 100% |
 
 ## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
 The project is currently AMBER as it is going as planned right now. We still need to make some strides on the database setup and need to complete our front-end mockup but once these are figured out we should be hitting our stride.
 
 ## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
 
 We will be working on completing the database setup along with the front-end mockup. 
 
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
 * **Siddique**: Working on setting up the database and hosted the web application on Vercel. Created the figma design, and ensured every developer had their environment setup. Finalized user stories. 
      **This coming week:** Setting up the database and application front-end
@@ -51,8 +48,6 @@ _For each team member, describe what work was done in the past week, how it cont
 * Pair programming 10/15 Siddique, Lijuan, Chakradhar
 
 ## Team Project Decisions:
-
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
 
 Removing the customer view from our application which changed the vision of the app to be more administrator based rather than customer based.
 

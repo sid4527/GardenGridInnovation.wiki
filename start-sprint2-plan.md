@@ -1,19 +1,57 @@
 # Sprint 2 Objectives
-1. User Authentication:
-* Implement user registration and login functionality (High).
-* Ensure secure password storage and user session management (High).
+## User Authentication:
+### Description:
+* Implement the user registration and login functionality, allowing users to create accounts and securely log in.(High)
+### Completion Criteria:
+* Users can successfully register with a unique username, email, and secure password.
+### Assignee:
+* Lijuan, Poojan
 
-2. Database Schema Development:
-* Finalize and implement the database schema for garden grids, plants, and user preferences (High).
+## Finalize/Implement Database Schema:
+### Description
+* Finalize the database schema for the garden grid, plant data, and user preferences.(High)
+* Ensure the schema design supports CRUD operations and integrates with APIs.(High)
+### Completion Criteria:
+* Database tables for garden grids, plants, and user preferences are created.
+### Assignee:
+* Chakradhar, Siddique, Rajveer
 
-3. API Development:
-* Develop RESTful APIs to handle CRUD operations for garden grids and plants (High).
-* Document the API endpoints for future reference (Medium).
+## API Development:
+### Description:
+* Develop RESTful APIs to support CRUD operations for managing garden grids and plant data.(Medium)
+### Completion Criteria:
+* Endpoints for Create, Read, Update, and Delete (CRUD) operations are implemented.
+* Each API endpoint is tested for proper functionality.
+### Assignee:
+* Siddique, Lijuan, Poojan
 
-4. Front-end Integration:
-* Connect the front-end with the back-end APIs for data retrieval and submission (High).
-* Create a responsive layout for the garden grid display (High).
+## Front-end Integration with Back-end API's:
+### Description:
+* Connect the front-end components with the back-end APIs to allow for data retrieval and submission.
+### Completion Criteria
+* Front-end forms and components communicate with the APIs to fetch and submit data.
+### Assignee:
+* Siddique, Chakri
 
-5. Initial Testing:
-* Write unit tests for core components and APIs (Medium).
-* Conduct peer reviews for the front-end and back-end integration (Medium).
+## Responsive Layout for Display:
+### Description:
+* Implement a responsive layout for the garden grid display, ensuring it works across various screen sizes.
+### Completion Criteria:
+* The garden grid layout adapts to different screen sizes (mobile, tablet, desktop).
+### Assignee:
+* Rajveer, Chakri
+
+## Peer Reviews for Front-End and Back-End Integration
+### Description:
+* Conduct peer reviews to ensure that front-end and back-end integration is smooth and meets quality standards.
+### Completion Criteria:
+* All key components of the front-end and back-end are reviewed by at least one other team member.
+### Assignee:
+* Rajveer, Poojan, Siddique, Lijuan, Chakradhar
+
+
+
+
+
+
+

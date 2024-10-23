@@ -1,7 +1,7 @@
 # Project Status Update
 
-### End of Sprint 1
-### Date:  10/15/2024
+###  Mid Sprint 1
+### Date:  10/22/2024
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**

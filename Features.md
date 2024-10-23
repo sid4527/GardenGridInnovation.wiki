@@ -9,8 +9,8 @@
 ## Growth Tracking
 * Input and log growth data for each plant and tree.
 * Upload and store photos to visually monitor growth progress.
-## Geo-Tracking
-* Store geo-coordinates for each plant/tree location.
-* Map view to visualize inventory distribution across the garden center.
+## Bin Identification Tracking
+* Individual ID numbers for each piece of inventory within the location
+* Unique tags for items in inventory
 
 

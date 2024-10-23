@@ -1,6 +1,6 @@
 # Project Status Update
 
-###  Mid Sprint 1
+###  Mid Sprint 2
 ### Date:  10/22/2024
 ## Major Project Feature Summary:
 

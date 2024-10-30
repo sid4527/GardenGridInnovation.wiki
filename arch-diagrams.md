@@ -17,4 +17,4 @@ The Garden Inventory System consists of three core web applications: Customer We
 ![container_diagram](https://github.com/user-attachments/assets/f28695e6-e28a-499c-a411-e53628dfbe81)
 
 The component diagram
-[Garden_component_diagram (1).pdf](https://github.com/user-attachments/files/17579167/Garden_component_diagram.1.pdf)
+![Garden_component_diagram](https://github.com/user-attachments/assets/d5fa78f9-a641-4d71-af68-f6d3721f88fb)

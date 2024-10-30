@@ -8,34 +8,34 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Inventory Management | :yellow_circle: | 30% |
-| Care Scheduling | :yellow_circle: | 35% |
-| Growth Tracking | :yellow_circle: | 30% |
-| Bin Identification Tracking | :yellow_circle: | 30% |
-| Inventory Viewing/Tracking | :yellow_circle: | 35% |
-| Filtering/Searching Data | :yellow_circle: | 35% |
+| Inventory Management | :yellow_circle: | 50% |
+| Care Scheduling | :yellow_circle: | 50% |
+| Growth Tracking | :yellow_circle: | 50% |
+| Bin Identification Tracking | :yellow_circle: | 40% |
+| Inventory Viewing/Tracking | :yellow_circle: | 50% |
+| Filtering/Searching Data | :yellow_circle: | 45% |
 
 ## Current Project Status: GREEN
 
-The project is currently GREEN as it is going as planned right now. We still need to make some small strides on the database setup and nearing completion of the front-end mockup which puts us in a very good position moving into the second half of this sprint.
+The project is currently GREEN as it is going as planned right now. We have completed the front-end pages in Sprint 2. We are focused on connecting the back-end to the front-end for Sprint 3.
 
 ## Team Goals for the upcoming week: 
 
-We will be working on completing the database setup along with finalizing the front-end mockup. 
+We will be working on connecting the back-end to the front-end in the upcoming week.
 
 ## Individual Team Member Status:
 
-* **Siddique**: Working on setting up the database, developing the front-end mockup and hosting it on a production server.
-     **This coming week:** Setting up the database and finalizing user-facing pages
+* **Siddique**: Continued working on setting up the database, finalized the front-end user-facing pages.
+     **This coming week:** Connecting the back-end to front-end.
 
-* **Lijuan**: Working on back-end code.
-     **This coming week:** Continuing work on back-end code and developing database schema.
+* **Lijuan**: Finished the database schema.
+     **This coming week:** Continuing work on back-end code.
 
-* **Chakri**: Developed the front-end login page.
-     **This coming week:** Continuing work on the front-end as the team is finalizing the user-facing pages.
+* **Chakri**: Developed the front-end user facing pages.
+     **This coming week:** Testing for the code and connecting the front-end to the back-end.
 
 * **Poojan**: Helping communicating with team and making updates to project board and wiki.
-     **This coming week:** Continuing updates on project and project board and working on unitesting and peer reviewing changes made.
+     **This coming week:** Continuing updates on project and project board and working on unit testing and peer reviewing changes made.
 
 * **Rajveer**: Communicating with the team to set up meetings. Updates made on the project board as well as project wiki.
      **This coming week:** Continuing updates on the project and project board and peer reviewing changes made.
@@ -44,10 +44,11 @@ We will be working on completing the database setup along with finalizing the fr
 ## Team activities:
 
 * Working group meeting 10/22, Everyone attended
+* Working group meeting 10/29, Everyone attended
 
 ## Team Project Decisions:
 
-No major decisions made in the Sprint 2.
+No major decisions made in Sprint 2.
 
 
 ## Other Comments:

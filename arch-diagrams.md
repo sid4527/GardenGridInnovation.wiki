@@ -1,5 +1,5 @@
 
-![Garden_component_diagram](https://github.com/user-attachments/assets/c42c8f2a-d30d-4b42-8a13-c84dd3ab7d4a)
+
 The context diagram
 
 This context diagram shows the Garden Inventory C4 design, where the Administrator manages system settings, user permissions, and inventory data, working with Staff on daily operations like stocking and order confirmations. 
@@ -16,3 +16,5 @@ The Garden Inventory System consists of three core web applications: Customer We
 
 ![container_diagram](https://github.com/user-attachments/assets/f28695e6-e28a-499c-a411-e53628dfbe81)
 
+The component diagram
+[Garden_component_diagram (1).pdf](https://github.com/user-attachments/files/17579167/Garden_component_diagram.1.pdf)

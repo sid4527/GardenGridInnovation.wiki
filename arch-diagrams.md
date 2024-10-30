@@ -1,3 +1,5 @@
+
+![Garden_component_diagram](https://github.com/user-attachments/assets/c42c8f2a-d30d-4b42-8a13-c84dd3ab7d4a)
 The context diagram
 
 This context diagram shows the Garden Inventory C4 design, where the Administrator manages system settings, user permissions, and inventory data, working with Staff on daily operations like stocking and order confirmations. 

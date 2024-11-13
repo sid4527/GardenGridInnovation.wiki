@@ -8,12 +8,12 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Inventory Management | :yellow_circle: | 75% |
-| Care Scheduling | :yellow_circle: | 75% |
-| Growth Tracking | :yellow_circle: | 75% |
-| Bin Identification Tracking | :yellow_circle: | 60% |
-| Inventory Viewing/Tracking | :yellow_circle: | 75% |
-| Filtering/Searching Data | :yellow_circle: | 60% |
+| Inventory Management | :yellow_circle: | 95% |
+| Care Scheduling | :yellow_circle: | 95% |
+| Growth Tracking | :yellow_circle: | 95% |
+| Bin Identification Tracking | :yellow_circle: | 80% |
+| Inventory Viewing/Tracking | :yellow_circle: | 85% |
+| Filtering/Searching Data | :yellow_circle: | 80% |
 
 ## Current Project Status: GREEN
 
@@ -24,13 +24,13 @@ We will be working to finalize the styling and functionality of the site and the
 
 ## Individual Team Member Status:
 
-* **Siddique**: Continued to work on the styling for the user-facing pages and connected the front-end to the back-end and hosted the database.
+* **Siddique**: Continued to work on the styling and ensuring the user-facing pages are functional.
      **This coming week:** Finalizing the styling and functionality for site.
 
-* **Lijuan**: Continued work on back-end code.
+* **Lijuan**: worked on user profile component development.
      **This coming week:** Making progress on back-end code.
 
-* **Chakri**: Created the test scripts.
+* **Chakri**: Created the test scripts and worked on the front-end
      **This coming week:** Working on completing all the test scripts.
 
 * **Poojan**: Helping communicating with team and making updates to project board and wiki.
@@ -44,6 +44,8 @@ We will be working to finalize the styling and functionality of the site and the
 
 * Working group meeting 11/1, Everyone attended
 * Working group meeting 11/05, Everyone attended
+* Working group meeting 11/07, Everyone attended
+* Working group meeting 11/12, Everyone attended
 
 ## Team Project Decisions:
 

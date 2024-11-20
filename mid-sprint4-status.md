@@ -20,7 +20,7 @@
 The project is currently GREEN as it is going as planned right now. We have connected the front-end to the back-end and made the database available. Focusing on comprehensive testing to ensure all features, styling, and functionality of the site work seamlessly.
 ## Team Goals for the upcoming week: 
 
-We will be working to finalize the styling and functionality of the site and the testing scripts.
+We will be working on the cosmetics and functionality of the site and completing the testing of all the features.
 
 ## Individual Team Member Status:
 

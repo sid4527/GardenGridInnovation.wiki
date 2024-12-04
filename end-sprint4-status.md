@@ -45,7 +45,6 @@ The project is GREEN as it is completed as planned right now.
 ## Team Project Decisions:
  ### We are removing the Bin Identification Tracking Feature.
 
-No major decisions made in Sprint 4.
 
 
 ## Other Comments:

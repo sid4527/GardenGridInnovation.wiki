@@ -23,14 +23,14 @@ The project is GREEN as it is completed as planned right now.
 
 * **Siddique**:  worked on the styling and cosmetics of the page
      
-* **Lijuan**: finished user profile component development and optimizing it.
+* **Lijuan**: finished user profile component development and optimizing it and did some progress on backend.
     
-* **Chakri**: compeleted on feature & front end testing
+* **Chakri**: completed on feature & front end testing
      
 
 * **Poojan**: Helping communicating with team and making updates to project board and wiki and making of presentation for the finals
     
-* **Rajveer**: Communicating with the team to set up meetings. Updates made on the project board as well as project wiki.
+* **Rajveer**: Communicating with the team to set up meetings. Updates made on the project board as well as project wiki and making of presentation for the finals.
     
 
 ## Team activities:
